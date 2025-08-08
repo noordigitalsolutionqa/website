@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noor Digital Solutions W.L.L. - Qatar's premier digital agency offering innovative web development, ERPNext, POS systems, mobile apps, and business services for Qatar and GCC markets.">
+    <meta name="keywords" content="web design Qatar, ERPNext Qatar, POS systems Qatar, digital marketing, mobile app development, Qatar business services">
+    <meta name="author" content="Noor Digital Solutions W.L.L.">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Noor Digital Solutions W.L.L.",
+        "url": "https://www.noordigital.business",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Doha",
+            "addressCountry": "Qatar"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+97474464994",
+            "contactType": "Customer Service",
+            "email": "info@noordigital.business"
+        }
+    }
+    </script>
+    <title>Noor Digital Solutions - Qatar's Innovative Digital Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #0ea5e9;
+            --secondary-purple: #8b5cf6;
+            --dark-bg: #0f172a;
+            --card-bg: #1e293b;
+            --accent-cyan: #06b6d4;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--dark-bg) 0%, #1e293b 100%);
+            overflow-x: hidden;
+        }
+        
+        .arabic-font {
+            font-family: 'Almarai', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(45deg, var(--primary-blue), var(--secondary-purple), var(--accent-cyan));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 300% 300%;
+            animation: gradient-flow 3s ease infinite;
+        }
+        
+        @keyframes gradient-flow {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(14, 165, 233, 0.3),
+                        0 0 40px rgba(14, 165, 233, 0.1),
+                        inset 0 0 20px rgba(14, 165, 233, 0.05);
+        }
+        
+        .service-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8) 0%, rgba(51, 65, 85, 0.8) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(14, 165, 233, 0.1), transparent);
+            transition: left 0.6s;
+        }
+        
+        .service-card:hover::before {
+            left: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(14, 165, 233, 0.2),
+                        0 0 30px rgba(139, 92, 246, 0.1);
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .slide-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        .slide-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        
+        .slide-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .progress-bar {
+            height: 8px;
+            background: linear-gradient(90deg, var(--primary-blue), var(--secondary-purple), var(--accent-cyan));
+            border-radius: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .progress-bar::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            animation: shimmer 2s infinite;
+        }
+        
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+        
+        .portfolio-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            transition: all 0.4s ease;
+        }
+        
+        .portfolio-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(14, 165, 233, 0.8), rgba(139, 92, 246, 0.8));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: 1;
+        }
+        
+        .portfolio-card:hover::before {
+            opacity: 1;
+        }
+        
+        .portfolio-card:hover {
+            transform: scale(1.05);
+        }
+        
+        .portfolio-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: white;
+            padding: 20px;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+            z-index: 2;
+        }
+        
+        .portfolio-card:hover .portfolio-overlay {
+            transform: translateY(0);
+        }
+        
+        .typing-animation {
+            border-right: 2px solid var(--primary-blue);
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 50% { border-color: var(--primary-blue); }
+            51%, 100% { border-color: transparent; }
+        }
+        
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+        
+        .scroll-indicator {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 9999;
+        }
+        
+        .scroll-progress {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-blue), var(--secondary-purple));
+            width: 0%;
+            transition: width 0.1s ease;
+        }
+        
+        .stats-counter {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary-blue);
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-hidden { display: none; }
+            .mobile-menu { display: block; }
+        }
+        
+        .hero-shapes {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .hero-shapes::before,
+        .hero-shapes::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            background: linear-gradient(45deg, rgba(14, 165, 233, 0.1), rgba(139, 92, 246, 0.1));
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        .hero-shapes::before {
+            width: 300px;
+            height: 300px;
+            top: 10%;
+            right: 10%;
+            animation-delay: 0s;
+        }
+        
+        .hero-shapes::after {
+            width: 200px;
+            height: 200px;
+            bottom: 20%;
+            left: 15%;
+            animation-delay: 4s;
+        }
+    </style>
+</head>
+<body class="text-white">
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-indicator">
+        <div class="scroll-progress" id="scroll-progress"></div>
+    </div>
+
+    <!-- Enhanced Navbar -->
+    <nav class="glassmorphism fixed top-0 w-full z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold gradient-text flex items-center">
+                    <i class="fas fa-star-and-crescent arabic-font mr-3"></i>
+                    <span class="arabic-font mr-2">نور</span> Noor Digital
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-300 hover:text-blue-400 transition-colors duration-300 relative">Home</a>
+                    <a href="#services" class="nav-link text-gray-300 hover:text-blue-400 transition-colors duration-300 relative">Services</a>
+                    <a href="#about" class="nav-link text-gray-300 hover:text-blue-400 transition-colors duration-300 relative">About</a>
+                    <a href="#portfolio" class="nav-link text-gray-300 hover:text-blue-400 transition-colors duration-300 relative">Portfolio</a>
+                    <a href="#contact" class="nav-link text-gray-300 hover:text-blue-400 transition-colors duration-300 relative">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="#contact" class="hidden md:block bg-gradient-to-r from-blue-500 to-purple-600 text-white px-6 py-2 rounded-full hover:from-blue-600 hover:to-purple-700 transition-all duration-300 neon-glow">
+                        Get a Quote
+                    </a>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button class="md:hidden text-white" id="mobile-menu-btn">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu fixed top-0 right-0 h-full w-64 glassmorphism z-40 p-6" id="mobile-menu">
+        <button class="absolute top-4 right-4 text-white text-xl" id="close-mobile-menu">
+            <i class="fas fa-times"></i>
+        </button>
+        <div class="mt-12 space-y-4">
+            <a href="#home" class="block text-gray-300 hover:text-blue-400 py-2">Home</a>
+            <a href="#services" class="block text-gray-300 hover:text-blue-400 py-2">Services</a>
+            <a href="#about" class="block text-gray-300 hover:text-blue-400 py-2">About</a>
+            <a href="#portfolio" class="block text-gray-300 hover:text-blue-400 py-2">Portfolio</a>
+            <a href="#contact" class="block text-gray-300 hover:text-blue-400 py-2">Contact</a>
+        </div>
+    </div>
+
+    <!-- Enhanced Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div id="particles-js" class="absolute inset-0 z-0"></div>
+        <div class="hero-shapes"></div>
+        
+        <div class="container mx-auto px-6 text-center z-10 relative">
+            <div class="fade-in">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                    <span class="gradient-text">Empower Your Future</span><br>
+                    <span class="text-white typing-animation" id="typing-text">with Digital Innovation</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-gray-300 max-w-4xl mx-auto leading-relaxed">
+                    Noor Digital Solutions delivers cutting-edge web, software, and business solutions tailored for Qatar and the GCC markets with unprecedented innovation.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#services" class="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-8 py-4 rounded-full font-semibold text-lg hover:from-blue-600 hover:to-purple-700 transition-all duration-300 neon-glow transform hover:scale-105">
+                        <i class="fas fa-rocket mr-2"></i>Discover Services
+                    </a>
+                    <a href="#contact" class="glassmorphism border-2 border-blue-400 text-blue-400 px-8 py-4 rounded-full font-semibold text-lg hover:bg-blue-400 hover:text-white transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-phone mr-2"></i>Free Consultation
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Floating Icons -->
+            <div class="absolute top-20 left-10 floating" style="animation-delay: 0s;">
+                <i class="fas fa-code text-blue-400 text-3xl opacity-20"></i>
+            </div>
+            <div class="absolute bottom-20 right-10 floating" style="animation-delay: 2s;">
+                <i class="fas fa-mobile-alt text-purple-400 text-3xl opacity-20"></i>
+            </div>
+            <div class="absolute top-1/2 right-20 floating" style="animation-delay: 4s;">
+                <i class="fas fa-cloud text-cyan-400 text-3xl opacity-20"></i>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-white text-2xl opacity-50"></i>
+        </div>
+    </section>
+
+    <!-- Enhanced Services Section -->
+    <section id="services" class="py-20 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-5xl font-bold mb-6 gradient-text">Our Innovative Solutions</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">Transforming businesses across Qatar and GCC with cutting-edge digital solutions</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card p-8 rounded-2xl fade-in group" style="transition-delay: 0.1s;">
+                    <div class="mb-6">
+                        <i class="fas fa-globe text-4xl text-blue-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-white">Web & Branding</h3>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed">Stunning websites, e-commerce platforms, and comprehensive branding solutions to elevate your digital presence and captivate your audience.</p>
+                    <div class="mt-6 flex items-center text-blue-400 group-hover:text-white transition-colors duration-300">
+                        <span class="font-medium">Learn More</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl fade-in group" style="transition-delay: 0.2s;">
+                    <div class="mb-6">
+                        <i class="fas fa-cogs text-4xl text-purple-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-white">ERPNext & Software</h3>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed">Custom ERPNext implementations, Qatar VAT-ready POS systems, and intelligent CRM solutions for seamless business operations.</p>
+                    <div class="mt-6 flex items-center text-purple-400 group-hover:text-white transition-colors duration-300">
+                        <span class="font-medium">Learn More</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl fade-in group" style="transition-delay: 0.3s;">
+                    <div class="mb-6">
+                        <i class="fas fa-mobile-alt text-4xl text-cyan-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-white">Mobile Apps</h3>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed">Flutter-powered Android and iOS applications for delivery services, e-commerce platforms, and comprehensive admin dashboards.</p>
+                    <div class="mt-6 flex items-center text-cyan-400 group-hover:text-white transition-colors duration-300">
+                        <span class="font-medium">Learn More</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl fade-in group" style="transition-delay: 0.4s;">
+                    <div class="mb-6">
+                        <i class="fas fa-chart-line text-4xl text-green-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-white">Digital Marketing</h3>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed">Strategic SEO, engaging social media campaigns, and targeted Google Ads to amplify your reach and drive sustainable growth.</p>
+                    <div class="mt-6 flex items-center text-green-400 group-hover:text-white transition-colors duration-300">
+                        <span class="font-medium">Learn More</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl fade-in group" style="transition-delay: 0.5s;">
+                    <div class="mb-6">
+                        <i class="fas fa-briefcase text-4xl text-yellow-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-white">Business Services</h3>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed">Complete trade license renewal, VAT filing assistance, and comprehensive company setup services for Qatar and GCC markets.</p>
+                    <div class="mt-6 flex items-center text-yellow-400 group-hover:text-white transition-colors duration-300">
+                        <span class="font-medium">Learn More</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform duration-300"></i>
+                    </div>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl fade-in group" style="transition-delay: 0.6s;">
+                    <div class="mb-6">
+                        <i class="fas fa-cloud text-4xl text-indigo-400 mb-4 group-hover:scale-110 transition-transform duration-300"></i>
+                        <h3 class="text-2xl font-semibold mb-4 text-white">Cloud Solutions</h3>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed">Scalable cloud applications and intelligent dashboards providing real-time business insights and analytics for informed decision-making.</p>
+                    <div class="mt-6 flex items-center text-indigo-400 group-hover:text-white transition-colors duration-300">
+                        <span class="font-medium">Learn More</span>
+                        <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform duration-300"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced About Section -->
+    <section id="about" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-blue-500 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-purple-500 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-5xl font-bold mb-6 gradient-text">About Noor Digital Solutions</h2>
+                <p class="text-2xl mb-4 arabic-font text-blue-300">نور للحلول الرقمية - شريكك الموثوق في التحول الرقمي في قطر</p>
+                <div class="max-w-4xl mx-auto">
+                    <p class="text-xl text-gray-300 leading-relaxed mb-8">
+                        Led by Abdul Fathah, we are a Qatar-registered digital agency committed to delivering innovative solutions that exceed expectations. Our customer-centric approach ensures 100% satisfaction across Qatar and the GCC region.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+                <div class="text-center fade-in glassmorphism p-8 rounded-2xl" style="transition-delay: 0.1s;">
+                    <div class="stats-counter gradient-text mb-2" data-target="100">0</div>
+                    <h4 class="text-xl font-semibold text-white mb-2">Happy Clients</h4>
+                    <p class="text-gray-400">Satisfied customers across Qatar</p>
+                    <div class="progress-bar mx-auto mt-4" style="width: 80%;"></div>
+                </div>
+                
+                <div class="text-center fade-in glassmorphism p-8 rounded-2xl" style="transition-delay: 0.2s;">
+                    <div class="stats-counter gradient-text mb-2" data-target="500">0</div>
+                    <h4 class="text-xl font-semibold text-white mb-2">Projects Completed</h4>
+                    <p class="text-gray-400">Successful digital transformations</p>
+                    <div class="progress-bar mx-auto mt-4" style="width: 90%;"></div>
+                </div>
+                
+                <div class="text-center fade-in glassmorphism p-8 rounded-2xl" style="transition-delay: 0.3s;">
+                    <div class="stats-counter gradient-text mb-2" data-target="5">0</div>
+                    <h4 class="text-xl font-semibold text-white mb-2">Years Experience</h4>
+                    <p class="text-gray-400">Proven expertise in digital solutions</p>
+                    <div class="progress-bar mx-auto mt-4" style="width: 70%;"></div>
+                </div>
+                
+                <div class="text-center fade-in glassmorphism p-8 rounded-2xl" style="transition-delay: 0.4s;">
+                    <div class="stats-counter gradient-text mb-2" data-target="100">0</div>
+                    <h4 class="text-xl font-semibold text-white mb-2">Customer Satisfaction</h4>
+                    <p class="text-gray-400">Commitment to excellence</p>
+                    <div class="progress-bar mx-auto mt-4" style="width: 100%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Portfolio Section -->
+    <section id="portfolio" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-5xl font-bold mb-6 gradient-text">Our Portfolio</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">Showcasing our finest digital creations and successful project implementations</p>
+            </div>
+            
+            <div class="flex justify-center flex-wrap gap-4 mb-12">
+                <button class="filter-btn bg-gradient-to-r from-blue-500 to-purple-600 text-white px-6 py-3 rounded-full font-medium transition-all duration-300 neon-glow" data-filter="all">
+                    All Projects
+                </button>
+                <button class="filter-btn glassmorphism text-gray-300 px-6 py-3 rounded-full font-medium hover:text-white transition-all duration-300" data-filter="web">
+                    Web Development
+                </button>
+                <button class="filter-btn glassmorphism text-gray-300 px-6 py-3 rounded-full font-medium hover:text-white transition-all duration-300" data-filter="software">
+                    Software Solutions
+                </button>
+                <button class="filter-btn glassmorphism text-gray-300 px-6 py-3 rounded-full font-medium hover:text-white transition-all duration-300" data-filter="mobile">
+                    Mobile Apps
+                </button>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="portfolio-card web fade-in" style="transition-delay: 0.1s;">
+                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="E-Commerce Website" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay">
+                        <h3 class="text-xl font-semibold mb-2">Premium E-Commerce Platform</h3>
+                        <p class="text-sm opacity-90">A fully responsive online store with advanced payment integration and inventory management.</p>
+                        <div class="mt-4 flex space-x-2">
+                            <span class="bg-blue-500 px-3 py-1 rounded-full text-xs">E-Commerce</span>
+                            <span class="bg-purple-500 px-3 py-1 rounded-full text-xs">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card software fade-in" style="transition-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="POS System" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay">
+                        <h3 class="text-xl font-semibold mb-2">Qatar VAT-Ready POS System</h3>
+                        <p class="text-sm opacity-90">Comprehensive point-of-sale system with integrated inventory, billing, and VAT compliance features.</p>
+                        <div class="mt-4 flex space-x-2">
+                            <span class="bg-green-500 px-3 py-1 rounded-full text-xs">POS</span>
+                            <span class="bg-yellow-500 px-3 py-1 rounded-full text-xs">VAT Ready</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card mobile fade-in" style="transition-delay: 0.3s;">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mobile App" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay">
+                        <h3 class="text-xl font-semibold mb-2">Delivery Management App</h3>
+                        <p class="text-sm opacity-90">Flutter-based cross-platform mobile application for efficient delivery service management.</p>
+                        <div class="mt-4 flex space-x-2">
+                            <span class="bg-cyan-500 px-3 py-1 rounded-full text-xs">Flutter</span>
+                            <span class="bg-indigo-500 px-3 py-1 rounded-full text-xs">Cross-platform</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card web fade-in" style="transition-delay: 0.4s;">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Analytics Dashboard" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay">
+                        <h3 class="text-xl font-semibold mb-2">Business Analytics Dashboard</h3>
+                        <p class="text-sm opacity-90">Real-time business intelligence dashboard with advanced reporting and data visualization.</p>
+                        <div class="mt-4 flex space-x-2">
+                            <span class="bg-orange-500 px-3 py-1 rounded-full text-xs">Analytics</span>
+                            <span class="bg-red-500 px-3 py-1 rounded-full text-xs">Real-time</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card software fade-in" style="transition-delay: 0.5s;">
+                    <img src="https://images.unsplash.com/photo-1553484771-371a605b060b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="ERP System" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay">
+                        <h3 class="text-xl font-semibold mb-2">Custom ERPNext Implementation</h3>
+                        <p class="text-sm opacity-90">Tailored enterprise resource planning solution for streamlined business operations.</p>
+                        <div class="mt-4 flex space-x-2">
+                            <span class="bg-blue-600 px-3 py-1 rounded-full text-xs">ERP</span>
+                            <span class="bg-purple-600 px-3 py-1 rounded-full text-xs">Custom</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-card mobile fade-in" style="transition-delay: 0.6s;">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Admin Dashboard" class="w-full h-64 object-cover">
+                    <div class="portfolio-overlay">
+                        <h3 class="text-xl font-semibold mb-2">Mobile Admin Dashboard</h3>
+                        <p class="text-sm opacity-90">Comprehensive mobile administration panel with user management and system controls.</p>
+                        <div class="mt-4 flex space-x-2">
+                            <span class="bg-teal-500 px-3 py-1 rounded-full text-xs">Admin</span>
+                            <span class="bg-pink-500 px-3 py-1 rounded-full text-xs">Mobile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Contact Section -->
+    <section id="contact" class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-cyan-500 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-500 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-5xl font-bold mb-6 gradient-text">Ready to Transform Your Business?</h2>
+                <p class="text-xl text-gray-400 max-w-3xl mx-auto">Let's discuss your project and bring your digital vision to life with our expert team</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="slide-in-left">
+                    <div class="glassmorphism p-8 rounded-2xl neon-glow">
+                        <h3 class="text-2xl font-semibold mb-6 gradient-text">Get In Touch</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-gradient-to-r from-blue-500 to-purple-600 p-3 rounded-full">
+                                    <i class="fas fa-envelope text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Email Address</p>
+                                    <a href="mailto:info@noordigital.business" class="text-white hover:text-blue-400 transition-colors duration-300">info@noordigital.business</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-gradient-to-r from-green-500 to-teal-600 p-3 rounded-full">
+                                    <i class="fas fa-phone text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Phone / WhatsApp</p>
+                                    <a href="tel:+97474464994" class="text-white hover:text-green-400 transition-colors duration-300">+974 7446 4994</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-gradient-to-r from-purple-500 to-pink-600 p-3 rounded-full">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Location</p>
+                                    <p class="text-white">Doha, Qatar</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-gradient-to-r from-orange-500 to-red-600 p-3 rounded-full">
+                                    <i class="fas fa-clock text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Business Hours</p>
+                                    <p class="text-white">Sun - Thu, 9AM - 6PM</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-gradient-to-r from-indigo-500 to-blue-600 p-3 rounded-full">
+                                    <i class="fas fa-globe text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-gray-400 text-sm">Website</p>
+                                    <a href="http://www.noordigital.business" class="text-white hover:text-blue-400 transition-colors duration-300">www.noordigital.business</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slide-in-right">
+                    <form id="contact-form" class="glassmorphism p-8 rounded-2xl space-y-6 neon-glow">
+                        <h3 class="text-2xl font-semibold mb-6 gradient-text">Send Us a Message</h3>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="form-group">
+                                <input type="text" id="first-name" placeholder="First Name" class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 text-white focus:border-blue-400 focus:outline-none transition-colors duration-300" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="last-name" placeholder="Last Name" class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 text-white focus:border-blue-400 focus:outline-none transition-colors duration-300" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email Address" class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 text-white focus:border-blue-400 focus:outline-none transition-colors duration-300" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number" class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 text-white focus:border-blue-400 focus:outline-none transition-colors duration-300">
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="service" class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 text-white focus:border-blue-400 focus:outline-none transition-colors duration-300" required>
+                                <option value="" disabled selected>Select Service</option>
+                                <option value="web-branding">Web & Branding</option>
+                                <option value="software-solutions">ERPNext & Software Solutions</option>
+                                <option value="digital-marketing">Digital Marketing</option>
+                                <option value="mobile-apps">Mobile & Cloud Apps</option>
+                                <option value="business-services">Business Services</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Tell us about your project..." class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700 text-white focus:border-blue-400 focus:outline-none transition-colors duration-300 h-32 resize-none" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white px-8 py-4 rounded-xl font-semibold text-lg hover:from-blue-600 hover:to-purple-700 transition-all duration-300 neon-glow transform hover:scale-105">
+                            <i class="fas fa-paper-plane mr-2"></i>Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/97474464994" target="_blank" class="fixed bottom-6 right-6 bg-gradient-to-r from-green-500 to-teal-600 text-white p-4 rounded-full shadow-2xl hover:from-green-600 hover:to-teal-700 z-50 transition-all duration-300 transform hover:scale-110 neon-glow" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp text-2xl"></i>
+        <div class="absolute -top-2 -left-2 w-6 h-6 bg-red-500 rounded-full flex items-center justify-center">
+            <span class="text-xs font-bold">1</span>
+        </div>
+    </a>
+
+    <!-- Enhanced Footer -->
+    <footer class="glassmorphism py-12 mt-20">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <h3 class="text-2xl font-bold gradient-text mb-4">
+                        <span class="arabic-font mr-2">نور</span> Noor Digital Solutions
+                    </h3>
+                    <p class="text-gray-400 mb-4 leading-relaxed">
+                        Transforming businesses across Qatar and GCC with innovative digital solutions. Your trusted partner in digital transformation.
+                    </p>
+                    <p class="arabic-font text-blue-300 text-lg">🇶🇦 شركة مسجلة في قطر</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="#home" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 block">Home</a>
+                        <a href="#services" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 block">Services</a>
+                        <a href="#about" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 block">About</a>
+                        <a href="#portfolio" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 block">Portfolio</a>
+                        <a href="#contact" class="text-gray-400 hover:text-blue-400 transition-colors duration-300 block">Contact</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors duration-300">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-purple-400 transition-colors duration-300">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors duration-300">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="https://wa.me/97474464994" class="text-gray-400 hover:text-green-400 transition-colors duration-300">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2025 Noor Digital Solutions W.L.L. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Enhanced Particles.js Configuration
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 100, density: { enable: true, value_area: 800 } },
+                color: { value: ['#0ea5e9', '#8b5cf6', '#06b6d4'] },
+                shape: { 
+                    type: 'circle',
+                    stroke: { width: 0, color: '#000000' },
+                    polygon: { nb_sides: 5 }
+                },
+                opacity: { value: 0.6, random: true, anim: { enable: true, speed: 1, opacity_min: 0.1, sync: false } },
+                size: { value: 4, random: true, anim: { enable: true, speed: 2, size_min: 0.1, sync: false } },
+                line_linked: { 
+                    enable: true, 
+                    distance: 150, 
+                    color: '#0ea5e9', 
+                    opacity: 0.4, 
+                    width: 1 
+                },
+                move: { 
+                    enable: true, 
+                    speed: 3, 
+                    direction: 'none', 
+                    random: false, 
+                    straight: false, 
+                    out_mode: 'out', 
+                    bounce: false,
+                    attract: { enable: false, rotateX: 600, rotateY: 1200 }
+                }
+            },
+            interactivity: {
+                detect_on: 'canvas',
+                events: { 
+                    onhover: { enable: true, mode: 'repulse' }, 
+                    onclick: { enable: true, mode: 'push' }, 
+                    resize: true 
+                },
+                modes: { 
+                    grab: { distance: 400, line_linked: { opacity: 1 } },
+                    bubble: { distance: 400, size: 40, duration: 2, opacity: 8, speed: 3 },
+                    repulse: { distance: 100, duration: 0.4 },
+                    push: { particles_nb: 4 },
+                    remove: { particles_nb: 2 }
+                }
+            },
+            retina_detect: true
+        });
+
+        // Smooth scrolling with offset for navbar
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 80;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Enhanced scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right').forEach(element => {
+            observer.observe(element);
+        });
+
+        // Navbar scroll effect
+        let lastScroll = 0;
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                navbar.classList.add('backdrop-blur-md', 'bg-gray-900/80');
+            } else {
+                navbar.classList.remove('backdrop-blur-md', 'bg-gray-900/80');
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Scroll progress indicator
+        window.addEventListener('scroll', () => {
+            const scrollProgress = document.getElementById('scroll-progress');
+            const scrollTop = window.pageYOffset;
+            const docHeight = document.body.scrollHeight - window.innerHeight;
+            const scrollPercent = (scrollTop / docHeight) * 100;
+            scrollProgress.style.width = scrollPercent + '%';
+        });
+
+        // Mobile menu functionality
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMobileMenu = document.getElementById('close-mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+        });
+
+        closeMobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+        });
+
+        // Close mobile menu when clicking on links
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        // Stats counter animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stats-counter');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const increment = target / 100;
+                let count = 0;
+                
+                const updateCounter = () => {
+                    if (count < target) {
+                        count += increment;
+                        counter.textContent = Math.ceil(count) + (target === 100 && counter.textContent.includes('Customer') ? '%' : '+');
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target + (target === 100 && counter.textContent.includes('Customer') ? '%' : '+');
+                    }
+                };
+                
+                updateCounter();
+            });
+        }
+
+        // Trigger counter animation when about section is visible
+        const aboutSection = document.getElementById('about');
+        let counterAnimated = false;
+
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !counterAnimated) {
+                    animateCounters();
+                    counterAnimated = true;
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counterObserver.observe(aboutSection);
+
+        // Portfolio filter functionality
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('bg-gradient-to-r', 'from-blue-500', 'to-purple-600', 'neon-glow');
+                    btn.classList.add('glassmorphism', 'text-gray-300');
+                });
+                
+                button.classList.remove('glassmorphism', 'text-gray-300');
+                button.classList.add('bg-gradient-to-r', 'from-blue-500', 'to-purple-600', 'neon-glow');
+
+                // Filter items
+                const filter = button.getAttribute('data-filter');
+                
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 100);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Enhanced form submission
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            
+            // Show loading state
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Sending...';
+            submitBtn.disabled = true;
+            
+            // Simulate form submission
+            setTimeout(() => {
+                submitBtn.innerHTML = '<i class="fas fa-check mr-2"></i>Message Sent!';
+                submitBtn.classList.add('bg-green-500');
+                
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    submitBtn.classList.remove('bg-green-500');
+                    this.reset();
+                }, 2000);
+                
+                // Show success message
+                alert('🎉 Thank you for your message! We will get back to you within 24 hours.');
+            }, 2000);
+        });
+
+        // Typing animation for hero text
+        const typingText = document.getElementById('typing-text');
+        const phrases = [
+            'with Digital Innovation',
+            'through Technology Excellence',
+            'via Smart Solutions',
+            'with Creative Vision'
+        ];
+        
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        
+        function typeEffect() {
+            const currentPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                typingText.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingText.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+            
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                setTimeout(() => isDeleting = true, 2000);
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+            }
+            
+            const typeSpeed = isDeleting ? 50 : 100;
+            setTimeout(typeEffect, typeSpeed);
+        }
+        
+        setTimeout(typeEffect, 1000);
+
+        // Add floating animation to service cards on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const serviceCards = document.querySelectorAll('.service-card');
+            
+            serviceCards.forEach((card, index) => {
+                const speed = 0.5 + (index * 0.1);
+                card.style.transform = `translateY(${scrolled * speed * 0.1}px)`;
+            });
+        });
+
+        // Enhanced page loading animation
+        window.addEventListener('load', () => {
+            document.body.classList.add('loaded');
+            
+            // Trigger initial animations
+            setTimeout(() => {
+                document.querySelectorAll('.fade-in').forEach((element, index) => {
+                    setTimeout(() => {
+                        element.classList.add('visible');
+                    }, index * 100);
+                });
+            }, 500);
+        });
+    </script>
+</body>
+</html>
